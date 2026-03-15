@@ -1,0 +1,13 @@
+{
+  "name": "modular-commerce-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Modular e-commerce backend built with NestJS, Drizzle ORM, PostgreSQL and Docker",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "prepare": "echo \"root workspace ready\""
+  }
+}
