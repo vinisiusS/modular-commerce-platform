@@ -9,5 +9,8 @@
   ],
   "scripts": {
     "prepare": "echo \"root workspace ready\""
+  },
+  "devDependencies": {
+    "@nestjs/cli": "^11.0.16"
   }
 }
